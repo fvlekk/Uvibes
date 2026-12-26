@@ -2,7 +2,9 @@
 
 Landing page de **KnowledgeFlow**, une plateforme de partage de connaissances pour les équipes en entreprise. Conçue pour libérer l'intelligence collective en rendant conseils, bonnes pratiques et expertise interne accessibles à tous.
 
-**Demo en ligne : [uvibes-final.vercel.app](https://uvibes-final.vercel.app/)**
+**Demo en ligne : [uvibes-demo.vercel.app](https://uvibes-demo.vercel.app/)**
+
+![Page d'accueil avec son fond animé](docs/accueil.jpg)
 
 ---
 
@@ -51,17 +53,6 @@ Aucune dépendance externe UI — composants 100% custom avec animations CSS et 
 - **Carrousel** de mockups produit
 - **Défilement infini** des logos partenaires (CSS `transform` loop)
 - **Responsive** : breakpoints à 980px, 768px, 560px
-
----
-
-## Chiffres clés (StatsSection)
-
-| Métrique | Valeur |
-|----------|--------|
-| Utilisateurs actifs | 50 000+ |
-| Entreprises clientes | 120 |
-| Gain de temps moyen | +35% |
-| Satisfaction utilisateur | 4,8/5 |
 
 ---
 
@@ -143,7 +134,7 @@ npm start
 
 Le projet est déployé en continu sur Vercel :
 
-**URL de production : [https://uvibes-final.vercel.app/](https://uvibes-final.vercel.app/)**
+**URL de production : [https://uvibes-demo.vercel.app/](https://uvibes-demo.vercel.app/)**
 
 Tout push sur `main` déclenche un redéploiement automatique.
 
@@ -151,31 +142,6 @@ Pour déployer manuellement depuis la CLI :
 ```bash
 npm install -g vercel
 vercel --prod
-```
-
-### Autres plateformes
-
-**Netlify :**
-```bash
-npm run build
-# Dossier à déployer : .next/
-```
-
-**Docker :**
-```dockerfile
-FROM node:18-alpine
-WORKDIR /app
-COPY package*.json ./
-RUN npm install
-COPY . .
-RUN npm run build
-EXPOSE 3000
-CMD ["npm", "start"]
-```
-
-```bash
-docker build -t uvibes .
-docker run -p 3000:3000 uvibes
 ```
 
 ---
